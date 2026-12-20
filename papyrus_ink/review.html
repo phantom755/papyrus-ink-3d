@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>3D ink comparison</title>
+<style>
+:root{font:16px/1.5 system-ui,sans-serif;color:#1a302c;background:#f8f7f1}
+body{max-width:1540px;margin:0 auto;padding:24px 3vw 56px}
+header{display:flex;justify-content:space-between;gap:20px;align-items:baseline;flex-wrap:wrap}
+h1{font:clamp(24px,3vw,36px)/1.2 Georgia,serif;margin:0 0 .3em}
+header span{color:#834d21;text-transform:uppercase;letter-spacing:.1em;font-size:12px;font-weight:700}
+p{max-width:85ch;margin:.7em 0}
+nav,.legend{display:flex;gap:12px 24px;flex-wrap:wrap;align-items:center}
+nav{border-block:1px solid #ccd2c9;margin-top:20px;padding:12px 0}
+label{display:flex;align-items:center;gap:10px}
+select,button{font:inherit;font-size:15px;padding:6px 8px;border:1px solid #a8b9ae;border-radius:4px;background:white;color:inherit;max-width:70vw}
+select:focus,button:focus{outline:3px solid #7eabc8}
+.views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:12px}
+figure{margin:0}
+figcaption{font-weight:600;margin-bottom:8px}
+.frame{overflow:auto;max-height:68vh;border:1px solid #c7cdc6;background:#c9d7de}
+canvas{display:block;image-rendering:pixelated;cursor:crosshair}
+small,#readout,#sub{font-size:14px;color:#38534c}
+#readout{display:block;padding:10px 0;min-height:1.5em;font-variant-numeric:tabular-nums}
+.legend{font-size:14px;gap:6px 18px}
+i{display:inline-block;width:1em;height:1em;border:1px solid #a6b4ae;margin-right:6px;vertical-align:-2px}
+ol{padding-left:1.2em;max-width:90ch}
+@media(max-width:680px){.views{grid-template-columns:1fr}.frame{max-height:41vh}nav{gap:10px}}
+</style>
+</head>
+<body>
+<header><h1>3D ink comparison</h1><span>Private review · Keep offline</span></header>
+<p>Compare the ink evidence in the same scored locations. The mask is a published reference. All four predictions came from the raw scan before projection.</p>
+<nav>
+<label>Area <select id="area" aria-label="Area"></select></label>
+<label>Display <select id="mode"><option>Peak score</option><option>Near-peak span</option></select></label>
+<label>Zoom <select id="zoom"><option value="0">Fit</option><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option><option value="6">6×</option></select></label>
+<button id="swap" type="button">Swap sides</button>
+</nav>
+<p id="sub"></p>
+<div class="legend">
+<span><i style="background:#c9d7de"></i>Outside the test mask</span>
+<span><i style="background:#efdbb7"></i>No supported score</span>
+<span><i style="background:linear-gradient(90deg,#fff,#000);width:50px"></i><span id="key">Low to high evidence</span></span>
+</div>
+<div class="views">
+<figure><figcaption><label>Left <select id="left"></select></label></figcaption><div class="frame" id="p0"><canvas id="c0" aria-label="Left view"></canvas></div></figure>
+<figure><figcaption><label>Right <select id="right"></select></label></figcaption><div class="frame" id="p1"><canvas id="c1" aria-label="Right view"></canvas></div></figure>
+</div>
+<output id="readout" aria-live="polite">Point to either image to read both values.</output>
+<small>When zoomed in, scroll either panel to move both views.</small>
+<ol>
+<li>Each square is one sampled position. No letter annotations, interpolation or sharpening were added. Scores use the same 0–255 scale in every panel. Black in the reference means marked ink.</li>
+<li>Peak score takes the maximum across the sampled depth interval. Near-peak span measures the distance between the first and last samples at or above 80% of that peak. A dark orange pixel represents a wide response. The reference always shows the mask.</li>
+<li>A broad response may indicate poor localization. Adjacent samples can also land on the same voxel. These measurements cannot establish that a stroke crossed onto another leaf.</li>
+</ol>
+<script>
+"use strict";
+const data=/*PANELS*/null;
+const get=id=>document.getElementById(id);
+const labels=["Reference mask","Primary · M7","Secondary · ridge tracing","Simple average","Fused output"];
+const cv=[get("c0"),get("c1")], panes=[get("p0"),get("p1")], choices=[get("left"),get("right")];
+let buffers=[],current,revision=0;
+document.title="PHerc. "+data.code+" | 3D ink comparison";
+data.views.forEach((r,i)=>get("area").add(new Option((i+1)+" · "+r.name.slice(0,14)+" · "+r.origin.join(", "),i)));
+choices.forEach((el,i)=>{labels.forEach((s,k)=>el.add(new Option(s,k)));el.selectedIndex=i*4;el.onchange=render});
+function decode(s,h,w){
+ return new Promise((resolve,reject)=>{
+ const img=new Image();
+ img.onload=()=>{if(img.width!==w||img.height!==h){reject(Error("Dimensions differ"));return}
+ const a=document.createElement("canvas");a.width=w;a.height=h;
+ const x=a.getContext("2d");x.drawImage(img,0,0);
+ resolve(x.getImageData(0,0,w,h).data)};
+ img.onerror=()=>reject(Error("Cannot decode panel"));img.src="data:image/png;base64,"+s;
+ });
+}
+async function load(){
+ const seq=++revision,row=data.views[get("area").selectedIndex];
+ const [h,w]=row.shape;
+ get("sub").textContent="Loading samples…";
+ const result=await Promise.all(row.images.map(s=>decode(s,h,w)));
+ if(revision!==seq)return;
+ buffers=result;current=row;
+ get("sub").textContent="PHerc. "+data.code+" · "+row.name+" · row "+row.origin[0]+", column "+row.origin[1]+" · step "+row.step+" · ±"+row.radius+" voxels · "+row.count.toLocaleString()+" evaluated · "+row.positive.toLocaleString()+" marked";
+ panes.forEach(p=>{p.scrollLeft=0;p.scrollTop=0});render();
+}
+function scale(){
+ if(!current)return;
+ const z=+get("zoom").value,w=current.shape[1];
+ cv.forEach((c,i)=>{c.style.width=z?(w*z)+"px":"100%";c.style.height="auto"});
+}
+function render(){
+ if(!current)return;
+ const [h,w]=current.shape,span=get("mode").selectedIndex;
+ get("key").textContent=span?"Orange increases with span up to "+(2*current.radius)+" steps":"Low to high evidence";
+ cv.forEach((c,i)=>{
+ const m=choices[i].selectedIndex,s=buffers[m];c.width=w;c.height=h;
+ const ctx=c.getContext("2d"),out=ctx.createImageData(w,h),pix=out.data;
+ for(let j=0;j<s.length;j+=4){
+  let g=255-s[j],r=g,b=g;
+  if(!s[j+2]){r=201;g=215;b=222}
+  else if(m&&!s[j]){r=239;g=219;b=183}
+  else if(m&&span){const a=s[j+1]/(2*current.radius);r=255-a*87;g=255-a*196;b=255-a*237}
+  pix[j]=r;pix[j+1]=g;pix[j+2]=b;pix[j+3]=255;
+ }
+ ctx.putImageData(out,0,0);
+ });
+ get("readout").textContent="Point to either image to read both values.";scale();
+}
+cv.forEach((canvas,i)=>{
+ canvas.onpointermove=ev=>{
+  if(!current)return;
+  const rect=canvas.getBoundingClientRect(),[h,w]=current.shape;
+  const y=Math.floor((ev.clientY-rect.top)*h/rect.height),x=Math.floor((ev.clientX-rect.left)*w/rect.width);
+  if(x<0||x>=w||y<0||y>=h)return;
+  const j=(y*w+x)*4;
+  const values=choices.map(sel=>{
+   const m=sel.selectedIndex,s=buffers[m];if(!s[j+2])return "outside";
+   if(!m)return s[j]?"marked":"unmarked";
+   return s[j]?s[j]+" / 255, span "+s[j+1]:"unsupported";
+  });
+  get("readout").textContent="Row "+(current.origin[0]+y*current.step)+", column "+(current.origin[1]+x*current.step)+" · left "+values[0]+" · right "+values[1];
+ };
+ panes[i].onscroll=()=>{const a=panes[i],b=panes[1-i];if(a.scrollTop!==b.scrollTop)b.scrollTop=a.scrollTop;if(a.scrollLeft!==b.scrollLeft)b.scrollLeft=a.scrollLeft};
+});
+get("swap").onclick=()=>{const a=choices[0].selectedIndex;choices[0].selectedIndex=choices[1].selectedIndex;choices[1].selectedIndex=a;render()};
+get("area").onchange=load;get("mode").onchange=render;get("zoom").onchange=scale;
+load().catch(e=>{get("sub").textContent=e.message});
+</script>
+</body>
+</html>

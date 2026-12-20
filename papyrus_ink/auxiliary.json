@@ -1,0 +1,124 @@
+{
+  "files": [
+    {
+      "name": "atlas/model.py",
+      "url": "https://raw.githubusercontent.com/Qualzz/atlas-mini-h/ec22f3bf586d5ba2ee50904493a827fdf25771bf/model.py",
+      "bytes": 8244,
+      "sha256": "946034db917999abc24e2fb767dd9959cbcd53c6e3c61c92fdf238725516172f"
+    },
+    {
+      "name": "atlas/LICENSE",
+      "url": "https://raw.githubusercontent.com/Qualzz/atlas-mini-h/ec22f3bf586d5ba2ee50904493a827fdf25771bf/LICENSE",
+      "bytes": 1063,
+      "sha256": "ee291ed6caa2940162004be5032c796ddd2ee9b6ba5d76abb51ec0041bd8af42"
+    },
+    {
+      "name": "dinovol/dinovol_2/model/backbone.py",
+      "url": "https://raw.githubusercontent.com/ScrollPrize/villa/f05d1c52784fff342df1ce7dd9d35b397fac2e0e/dinovol/dinovol_2/model/backbone.py",
+      "bytes": 10143,
+      "sha256": "fd9b5c06c632f34b946623f219ce1c58a448fc197cdd8a5a562ff34394e4fc58"
+    },
+    {
+      "name": "dinovol/dinovol_2/model/dinov2_eva.py",
+      "url": "https://raw.githubusercontent.com/ScrollPrize/villa/f05d1c52784fff342df1ce7dd9d35b397fac2e0e/dinovol/dinovol_2/model/dinov2_eva.py",
+      "bytes": 55077,
+      "sha256": "1bff2553b304bb80ac8c07ad691f13c98649a2b0d5f253bc0a5778cd79e69bd6"
+    },
+    {
+      "name": "dinovol/dinovol_2/__init__.py",
+      "url": "https://raw.githubusercontent.com/ScrollPrize/villa/f05d1c52784fff342df1ce7dd9d35b397fac2e0e/dinovol/dinovol_2/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "dinovol/dinovol_2/model/__init__.py",
+      "url": "https://raw.githubusercontent.com/ScrollPrize/villa/f05d1c52784fff342df1ce7dd9d35b397fac2e0e/dinovol/dinovol_2/model/__init__.py",
+      "bytes": 127,
+      "sha256": "e273368be8f1b131afb0fb11bad31435f082d7203361478d29f08b28d58df8d7"
+    },
+    {
+      "name": "dinovol/dinovol_2/ops/point_embeddings.py",
+      "url": "https://raw.githubusercontent.com/ScrollPrize/villa/f05d1c52784fff342df1ce7dd9d35b397fac2e0e/dinovol/dinovol_2/ops/point_embeddings.py",
+      "bytes": 9831,
+      "sha256": "87dbf39d36e4d8c03a2e307a4228739d6841aacc6c7a488d26454669ce6f2cd6"
+    },
+    {
+      "name": "dinovol/dinovol_2/model/patch_encode_decode.py",
+      "url": "https://raw.githubusercontent.com/ScrollPrize/villa/f05d1c52784fff342df1ce7dd9d35b397fac2e0e/dinovol/dinovol_2/model/patch_encode_decode.py",
+      "bytes": 30392,
+      "sha256": "06c68049845ddbf8ef0afa40dc428ea4bb8f1f75a153c979e1f5e80ba9a8e367"
+    },
+    {
+      "name": "dinovol/dinovol_2/model/rope.py",
+      "url": "https://raw.githubusercontent.com/ScrollPrize/villa/f05d1c52784fff342df1ce7dd9d35b397fac2e0e/dinovol/dinovol_2/model/rope.py",
+      "bytes": 20999,
+      "sha256": "3be018d30721eda4e878be477f69d97a43240f8a90e8ed8fb3fd68f6f6d66662"
+    },
+    {
+      "name": "dinovol/dinovol_2/ops/__init__.py",
+      "url": "https://raw.githubusercontent.com/ScrollPrize/villa/f05d1c52784fff342df1ce7dd9d35b397fac2e0e/dinovol/dinovol_2/ops/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "dinovol/dinovol_2/ops/channel_norm.py",
+      "url": "https://raw.githubusercontent.com/ScrollPrize/villa/f05d1c52784fff342df1ce7dd9d35b397fac2e0e/dinovol/dinovol_2/ops/channel_norm.py",
+      "bytes": 9926,
+      "sha256": "c051a9fb096d31ff5ff904697eb5812e55299198d5b9cb35c5666d2163f37022"
+    },
+    {
+      "name": "dinovol/dinovol_2/training/__init__.py",
+      "url": "https://raw.githubusercontent.com/ScrollPrize/villa/f05d1c52784fff342df1ce7dd9d35b397fac2e0e/dinovol/dinovol_2/training/__init__.py",
+      "bytes": 31,
+      "sha256": "66922beb51f238a14ca26e69750705235930de69d35719daab6319cf8d098aa3"
+    },
+    {
+      "name": "dinovol/LICENSE",
+      "url": "https://raw.githubusercontent.com/ScrollPrize/villa/f05d1c52784fff342df1ce7dd9d35b397fac2e0e/dinovol/LICENSE",
+      "bytes": 1075,
+      "sha256": "87070eec603117b5365e2172999e81b08890aef91c1673383cf9779ee9c89976"
+    },
+    {
+      "name": "dinovol/dinovol_2/training/checkpoint.py",
+      "url": "https://raw.githubusercontent.com/ScrollPrize/villa/f05d1c52784fff342df1ce7dd9d35b397fac2e0e/dinovol/dinovol_2/training/checkpoint.py",
+      "bytes": 1758,
+      "sha256": "9d24d9068cdce03cd8829d1a3fe46895da74388c0c59f9d63788b4a3ab80f1a8"
+    },
+    {
+      "name": "dinovol/LICENSES/DINOv3-LICENSE.md",
+      "url": "https://raw.githubusercontent.com/ScrollPrize/villa/f05d1c52784fff342df1ce7dd9d35b397fac2e0e/dinovol/LICENSES/DINOv3-LICENSE.md",
+      "bytes": 7503,
+      "sha256": "25d122eb8f5b880fd23c736fb6ea8018ee45c12237e00b8a86d14c653904999e"
+    },
+    {
+      "name": "dinovol/LICENSES/Apache-2.0.txt",
+      "url": "https://raw.githubusercontent.com/ScrollPrize/villa/f05d1c52784fff342df1ce7dd9d35b397fac2e0e/dinovol/LICENSES/Apache-2.0.txt",
+      "bytes": 11359,
+      "sha256": "600cc67cc4cb2f5ea317dcfc687ad1c74dc4bec8782bbe9db0afd83513b935b7"
+    },
+    {
+      "name": "dinovol/THIRD_PARTY_NOTICES.md",
+      "url": "https://raw.githubusercontent.com/ScrollPrize/villa/f05d1c52784fff342df1ce7dd9d35b397fac2e0e/dinovol/THIRD_PARTY_NOTICES.md",
+      "bytes": 2111,
+      "sha256": "0bc355b032f4065f6997866de92ccbff713802a79e1b1592c8df9145b9a0fa1d"
+    }
+  ],
+  "checkpoints": [
+    {
+      "id": "mini",
+      "repository": "AlexSychovUN/atlas-mini-h-allowed",
+      "revision": "0a1df90a37f9c93fb75cebde00498dd961ba8b25",
+      "filename": "atlas-mini-h.safetensors",
+      "bytes": 102827264,
+      "sha256": "d08057e3e56edddb9e074e906c6e3e8c666eb333bdb0698c87c338f118b91926"
+    },
+    {
+      "id": "mini",
+      "repository": "scrollprize/g256_compassrope_qknorm_step_781000",
+      "revision": "b84d07080a77ae12a76df6bd3e5a46a6e302b0ae",
+      "filename": "g256_compass_qknorm_checkpoint_step_781000.pt",
+      "bytes": 2573287759,
+      "sha256": "63f87d6217e3fbb5534dd4d941ed2676ab6d5fe00b9dccbca5f682a5c6b1749b"
+    }
+  ]
+}

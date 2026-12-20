@@ -1,0 +1,949 @@
+{
+  "scroll": "0841",
+  "score_radius": 4,
+  "exclusion_radius_samples": 4,
+  "regions": {
+    "20260220213127-w00": {
+      "all": {
+        "primary": {
+          "points": 30905,
+          "positives": 7432,
+          "prevalence": 0.240478886911503,
+          "supported": 0.6257887073289112,
+          "supported_positives": 0.5788482238966631,
+          "supported_negatives": 0.640650960678226,
+          "max_score": {
+            "roc_auc": 0.6092568875482846,
+            "average_precision": 0.5364657633156679
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.6094933632379863,
+            "average_precision": 0.5394324804723254
+          },
+          "supported_only_max": {
+            "roc_auc": 0.877948388489745,
+            "average_precision": 0.7518165125358063
+          },
+          "top_decile": {
+            "n": 3090,
+            "fraction_broad": 0.020388349514563107,
+            "mean_samples": 2.7016181229773464,
+            "cutoff": 117
+          },
+          "matched_ink": {
+            "n": 3983,
+            "fraction_broad": 0.02585990459452674,
+            "mean_abs_peak_offset": 1.8295505900075322,
+            "central_mass": 0.6811745476399479
+          },
+          "radius2_max": {
+            "roc_auc": 0.5674243560966481,
+            "average_precision": 0.4797220171219808
+          }
+        },
+        "secondary": {
+          "points": 30905,
+          "positives": 7432,
+          "prevalence": 0.240478886911503,
+          "supported": 0.8558809254165992,
+          "supported_positives": 0.8451291711517761,
+          "supported_negatives": 0.859285136113833,
+          "max_score": {
+            "roc_auc": 0.7554145529730997,
+            "average_precision": 0.6671596530555965
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.7579952296839962,
+            "average_precision": 0.6798124497562487
+          },
+          "supported_only_max": {
+            "roc_auc": 0.8614569385821537,
+            "average_precision": 0.7453493619923663
+          },
+          "top_decile": {
+            "n": 3090,
+            "fraction_broad": 0.22427184466019418,
+            "mean_samples": 3.4977346278317154,
+            "cutoff": 143
+          },
+          "matched_ink": {
+            "n": 3983,
+            "fraction_broad": 0.2686417273412001,
+            "mean_abs_peak_offset": 1.9233032052891454,
+            "central_mass": 0.6563807635519213
+          },
+          "radius2_max": {
+            "roc_auc": 0.6934968471665932,
+            "average_precision": 0.6254049386383287
+          }
+        },
+        "simple": {
+          "points": 30905,
+          "positives": 7432,
+          "prevalence": 0.240478886911503,
+          "supported": 0.8954214528393464,
+          "supported_positives": 0.8880516684607105,
+          "supported_negatives": 0.8977548672943382,
+          "max_score": {
+            "roc_auc": 0.792532967474666,
+            "average_precision": 0.6985962398248057
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.797917990722639,
+            "average_precision": 0.7132652183920403
+          },
+          "supported_only_max": {
+            "roc_auc": 0.8730116737056898,
+            "average_precision": 0.7563467909799372
+          },
+          "top_decile": {
+            "n": 3090,
+            "fraction_broad": 0.3482200647249191,
+            "mean_samples": 3.7702265372168284,
+            "cutoff": 148
+          },
+          "matched_ink": {
+            "n": 3983,
+            "fraction_broad": 0.46246547828270146,
+            "mean_abs_peak_offset": 1.9765001255335173,
+            "central_mass": 0.67077374018349
+          },
+          "radius2_max": {
+            "roc_auc": 0.7213759973726999,
+            "average_precision": 0.6504686550743151
+          }
+        },
+        "fused": {
+          "points": 30905,
+          "positives": 7432,
+          "prevalence": 0.240478886911503,
+          "supported": 0.8954214528393464,
+          "supported_positives": 0.8880516684607105,
+          "supported_negatives": 0.8977548672943382,
+          "max_score": {
+            "roc_auc": 0.782521820297209,
+            "average_precision": 0.6920331643252122
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.7841554506639032,
+            "average_precision": 0.6867375050202287
+          },
+          "supported_only_max": {
+            "roc_auc": 0.860454617354679,
+            "average_precision": 0.7489563702052435
+          },
+          "top_decile": {
+            "n": 3090,
+            "fraction_broad": 0.07702265372168285,
+            "mean_samples": 2.759223300970874,
+            "cutoff": 140
+          },
+          "matched_ink": {
+            "n": 3983,
+            "fraction_broad": 0.12553351744915892,
+            "mean_abs_peak_offset": 1.791233576031467,
+            "central_mass": 0.6775450770605936
+          },
+          "radius2_max": {
+            "roc_auc": 0.708008163376863,
+            "average_precision": 0.6333972697812214
+          }
+        },
+        "segmented_reference": {
+          "v3": {
+            "roc_auc": 0.907702882252504,
+            "average_precision": 0.8052503713226498
+          },
+          "v4": {
+            "roc_auc": 0.8955494327655937,
+            "average_precision": 0.7715943226419313
+          }
+        }
+      },
+      "outside_surface_boxes": {
+        "primary": {
+          "points": 20186,
+          "positives": 4873,
+          "prevalence": 0.2414049341127514,
+          "supported": 0.6422272862379867,
+          "supported_positives": 0.5706956700184691,
+          "supported_negatives": 0.6649905309214393,
+          "max_score": {
+            "roc_auc": 0.5964422605987284,
+            "average_precision": 0.5361864087689334
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.5968017876756214,
+            "average_precision": 0.5403607866897984
+          },
+          "supported_only_max": {
+            "roc_auc": 0.8783582624240335,
+            "average_precision": 0.7579350045908437
+          },
+          "top_decile": {
+            "n": 2018,
+            "fraction_broad": 0.024281466798810703,
+            "mean_samples": 2.700693756194252,
+            "cutoff": 113
+          },
+          "matched_ink": {
+            "n": 2624,
+            "fraction_broad": 0.03125,
+            "mean_abs_peak_offset": 1.6676956300813006,
+            "central_mass": 0.738666373770684
+          },
+          "radius2_max": {
+            "roc_auc": 0.5728484904948521,
+            "average_precision": 0.4991097038110514
+          }
+        },
+        "secondary": {
+          "points": 20186,
+          "positives": 4873,
+          "prevalence": 0.2414049341127514,
+          "supported": 0.8551471316754186,
+          "supported_positives": 0.8181818181818182,
+          "supported_negatives": 0.8669104682296088,
+          "max_score": {
+            "roc_auc": 0.7406922482930873,
+            "average_precision": 0.6632336486669959
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.744920644797098,
+            "average_precision": 0.682367771567824
+          },
+          "supported_only_max": {
+            "roc_auc": 0.8736926083216783,
+            "average_precision": 0.7569733630123837
+          },
+          "top_decile": {
+            "n": 2018,
+            "fraction_broad": 0.20416253716551042,
+            "mean_samples": 3.3889990089197224,
+            "cutoff": 143
+          },
+          "matched_ink": {
+            "n": 2624,
+            "fraction_broad": 0.26791158536585363,
+            "mean_abs_peak_offset": 1.7962461890243904,
+            "central_mass": 0.7019540995427567
+          },
+          "radius2_max": {
+            "roc_auc": 0.6784470727241878,
+            "average_precision": 0.6267004132283442
+          }
+        },
+        "simple": {
+          "points": 20186,
+          "positives": 4873,
+          "prevalence": 0.2414049341127514,
+          "supported": 0.8834836024967799,
+          "supported_positives": 0.8504001641699158,
+          "supported_negatives": 0.8940116241102332,
+          "max_score": {
+            "roc_auc": 0.7669051466177765,
+            "average_precision": 0.6884073844834382
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.7735945976272472,
+            "average_precision": 0.7111638083328312
+          },
+          "supported_only_max": {
+            "roc_auc": 0.8797490047832451,
+            "average_precision": 0.7670427093676637
+          },
+          "top_decile": {
+            "n": 2018,
+            "fraction_broad": 0.3121902874132805,
+            "mean_samples": 3.632804757185332,
+            "cutoff": 146
+          },
+          "matched_ink": {
+            "n": 2624,
+            "fraction_broad": 0.45503048780487804,
+            "mean_abs_peak_offset": 1.9851816565040652,
+            "central_mass": 0.71026454070901
+          },
+          "radius2_max": {
+            "roc_auc": 0.6997424184419433,
+            "average_precision": 0.6481930133038359
+          }
+        },
+        "fused": {
+          "points": 20186,
+          "positives": 4873,
+          "prevalence": 0.2414049341127514,
+          "supported": 0.8834836024967799,
+          "supported_positives": 0.8504001641699158,
+          "supported_negatives": 0.8940116241102332,
+          "max_score": {
+            "roc_auc": 0.7578186518782588,
+            "average_precision": 0.6847273343633914
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.7604322387077534,
+            "average_precision": 0.688958924218081
+          },
+          "supported_only_max": {
+            "roc_auc": 0.8677972994125295,
+            "average_precision": 0.7627152759132747
+          },
+          "top_decile": {
+            "n": 2018,
+            "fraction_broad": 0.04360753221010902,
+            "mean_samples": 2.7244796828543114,
+            "cutoff": 137
+          },
+          "matched_ink": {
+            "n": 2624,
+            "fraction_broad": 0.10289634146341463,
+            "mean_abs_peak_offset": 1.6435149898373986,
+            "central_mass": 0.7228144254257176
+          },
+          "radius2_max": {
+            "roc_auc": 0.6902727301271804,
+            "average_precision": 0.6382780332047835
+          }
+        },
+        "segmented_reference": {
+          "v3": {
+            "roc_auc": 0.9274848372591198,
+            "average_precision": 0.8296282821547609
+          },
+          "v4": {
+            "roc_auc": 0.9110403129316815,
+            "average_precision": 0.8064764564156568
+          }
+        }
+      }
+    },
+    "20260220214732-auto_grown_20260220144552896": {
+      "all": {
+        "primary": {
+          "points": 18750,
+          "positives": 6114,
+          "prevalence": 0.32608,
+          "supported": 0.5550933333333333,
+          "supported_positives": 0.4842983316977429,
+          "supported_negatives": 0.5893478949034504,
+          "max_score": {
+            "roc_auc": 0.5392004600674138,
+            "average_precision": 0.5103922981653528
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.5395541066678349,
+            "average_precision": 0.511559040586663
+          },
+          "supported_only_max": {
+            "roc_auc": 0.8213691285126591,
+            "average_precision": 0.706655951024305
+          },
+          "top_decile": {
+            "n": 1875,
+            "fraction_broad": 0.0021333333333333334,
+            "mean_samples": 2.808,
+            "cutoff": 145
+          },
+          "matched_ink": {
+            "n": 2912,
+            "fraction_broad": 0.002403846153846154,
+            "mean_abs_peak_offset": 1.529143772893773,
+            "central_mass": 0.7895202810599745
+          },
+          "radius2_max": {
+            "roc_auc": 0.5541322061376218,
+            "average_precision": 0.5088464328607043
+          }
+        },
+        "secondary": {
+          "points": 18750,
+          "positives": 6114,
+          "prevalence": 0.32608,
+          "supported": 0.9125866666666667,
+          "supported_positives": 0.9283611383709519,
+          "supported_negatives": 0.9049540993985439,
+          "max_score": {
+            "roc_auc": 0.8104522824382526,
+            "average_precision": 0.7374692109531473
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.8149059851323326,
+            "average_precision": 0.7626862380367512
+          },
+          "supported_only_max": {
+            "roc_auc": 0.855600703550694,
+            "average_precision": 0.7692148900224705
+          },
+          "top_decile": {
+            "n": 1875,
+            "fraction_broad": 0.45386666666666664,
+            "mean_samples": 4.1856,
+            "cutoff": 178
+          },
+          "matched_ink": {
+            "n": 2912,
+            "fraction_broad": 0.40315934065934067,
+            "mean_abs_peak_offset": 1.9216002747252747,
+            "central_mass": 0.6630216131017512
+          },
+          "radius2_max": {
+            "roc_auc": 0.7654613260781253,
+            "average_precision": 0.7155118640761227
+          }
+        },
+        "simple": {
+          "points": 18750,
+          "positives": 6114,
+          "prevalence": 0.32608,
+          "supported": 0.93104,
+          "supported_positives": 0.9363755315668957,
+          "supported_negatives": 0.9284583729028173,
+          "max_score": {
+            "roc_auc": 0.8110157948643393,
+            "average_precision": 0.7443214144007584
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.8167760283328377,
+            "average_precision": 0.7692018849938902
+          },
+          "supported_only_max": {
+            "roc_auc": 0.8531887109045242,
+            "average_precision": 0.7727399139993427
+          },
+          "top_decile": {
+            "n": 1875,
+            "fraction_broad": 0.5173333333333333,
+            "mean_samples": 4.361066666666667,
+            "cutoff": 181
+          },
+          "matched_ink": {
+            "n": 2912,
+            "fraction_broad": 0.595467032967033,
+            "mean_abs_peak_offset": 1.7473729395604394,
+            "central_mass": 0.700720412856234
+          },
+          "radius2_max": {
+            "roc_auc": 0.7720234985005276,
+            "average_precision": 0.728086335166044
+          }
+        },
+        "fused": {
+          "points": 18750,
+          "positives": 6114,
+          "prevalence": 0.32608,
+          "supported": 0.93104,
+          "supported_positives": 0.9363755315668957,
+          "supported_negatives": 0.9284583729028173,
+          "max_score": {
+            "roc_auc": 0.8042944643210881,
+            "average_precision": 0.7452471317945979
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.8008702995413823,
+            "average_precision": 0.7563672863726163
+          },
+          "supported_only_max": {
+            "roc_auc": 0.8454575847493587,
+            "average_precision": 0.7737285316667548
+          },
+          "top_decile": {
+            "n": 1875,
+            "fraction_broad": 0.0224,
+            "mean_samples": 3.071466666666667,
+            "cutoff": 179
+          },
+          "matched_ink": {
+            "n": 2912,
+            "fraction_broad": 0.0889423076923077,
+            "mean_abs_peak_offset": 1.5262934981684981,
+            "central_mass": 0.7286717450977969
+          },
+          "radius2_max": {
+            "roc_auc": 0.7633658520193977,
+            "average_precision": 0.7220317798582894
+          }
+        },
+        "segmented_reference": {
+          "v3": {
+            "roc_auc": 0.888973872025066,
+            "average_precision": 0.8321100241385839
+          },
+          "v4": {
+            "roc_auc": 0.878040831358354,
+            "average_precision": 0.8134431021267514
+          }
+        }
+      },
+      "outside_surface_boxes": {
+        "primary": {
+          "points": 12164,
+          "positives": 3695,
+          "prevalence": 0.3037652088128905,
+          "supported": 0.6151759289707334,
+          "supported_positives": 0.5009472259810555,
+          "supported_negatives": 0.6650135789349392,
+          "max_score": {
+            "roc_auc": 0.5265088100500576,
+            "average_precision": 0.4805664280206752
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.5269100025868442,
+            "average_precision": 0.4815424410372933
+          },
+          "supported_only_max": {
+            "roc_auc": 0.8258181522733412,
+            "average_precision": 0.6566990310564154
+          },
+          "top_decile": {
+            "n": 1216,
+            "fraction_broad": 0.0008223684210526315,
+            "mean_samples": 2.731907894736842,
+            "cutoff": 138
+          },
+          "matched_ink": {
+            "n": 1813,
+            "fraction_broad": 0.002206287920573635,
+            "mean_abs_peak_offset": 1.5849604706747564,
+            "central_mass": 0.775719328013429
+          },
+          "radius2_max": {
+            "roc_auc": 0.5386427392363552,
+            "average_precision": 0.4795965288035254
+          }
+        },
+        "secondary": {
+          "points": 12164,
+          "positives": 3695,
+          "prevalence": 0.3037652088128905,
+          "supported": 0.8923873725748109,
+          "supported_positives": 0.9131258457374831,
+          "supported_negatives": 0.8833392372180895,
+          "max_score": {
+            "roc_auc": 0.8008636928024214,
+            "average_precision": 0.7053652462907194
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.8048083026994414,
+            "average_precision": 0.7370958534923389
+          },
+          "supported_only_max": {
+            "roc_auc": 0.8545380959961244,
+            "average_precision": 0.743573192950584
+          },
+          "top_decile": {
+            "n": 1216,
+            "fraction_broad": 0.37335526315789475,
+            "mean_samples": 3.9909539473684212,
+            "cutoff": 180
+          },
+          "matched_ink": {
+            "n": 1813,
+            "fraction_broad": 0.3756205184776613,
+            "mean_abs_peak_offset": 1.9638444567015994,
+            "central_mass": 0.656386253398818
+          },
+          "radius2_max": {
+            "roc_auc": 0.7477833429281447,
+            "average_precision": 0.6786128470434243
+          }
+        },
+        "simple": {
+          "points": 12164,
+          "positives": 3695,
+          "prevalence": 0.3037652088128905,
+          "supported": 0.9154883262084841,
+          "supported_positives": 0.9234100135317997,
+          "supported_negatives": 0.9120321171330735,
+          "max_score": {
+            "roc_auc": 0.7973209784758263,
+            "average_precision": 0.7059280932757559
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.8054530165016376,
+            "average_precision": 0.7409571568858633
+          },
+          "supported_only_max": {
+            "roc_auc": 0.8462824721350848,
+            "average_precision": 0.7392845107150849
+          },
+          "top_decile": {
+            "n": 1216,
+            "fraction_broad": 0.44243421052631576,
+            "mean_samples": 4.149671052631579,
+            "cutoff": 181
+          },
+          "matched_ink": {
+            "n": 1813,
+            "fraction_broad": 0.5714285714285714,
+            "mean_abs_peak_offset": 1.9756756756756757,
+            "central_mass": 0.6923842050969371
+          },
+          "radius2_max": {
+            "roc_auc": 0.7523496422757135,
+            "average_precision": 0.6858084877511907
+          }
+        },
+        "fused": {
+          "points": 12164,
+          "positives": 3695,
+          "prevalence": 0.3037652088128905,
+          "supported": 0.9154883262084841,
+          "supported_positives": 0.9234100135317997,
+          "supported_negatives": 0.9120321171330735,
+          "max_score": {
+            "roc_auc": 0.7920598901573852,
+            "average_precision": 0.7075802208056052
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.7926049968754948,
+            "average_precision": 0.7310510440326481
+          },
+          "supported_only_max": {
+            "roc_auc": 0.8400354811330892,
+            "average_precision": 0.7410736699245788
+          },
+          "top_decile": {
+            "n": 1216,
+            "fraction_broad": 0.017269736842105265,
+            "mean_samples": 2.9021381578947367,
+            "cutoff": 178
+          },
+          "matched_ink": {
+            "n": 1813,
+            "fraction_broad": 0.10976282404853833,
+            "mean_abs_peak_offset": 1.6370104798676228,
+            "central_mass": 0.7146230003515529
+          },
+          "radius2_max": {
+            "roc_auc": 0.744529415646429,
+            "average_precision": 0.6797291606104814
+          }
+        },
+        "segmented_reference": {
+          "v3": {
+            "roc_auc": 0.8682291109931931,
+            "average_precision": 0.8045099315459173
+          },
+          "v4": {
+            "roc_auc": 0.8669158122011807,
+            "average_precision": 0.7860207455432706
+          }
+        }
+      }
+    },
+    "20260221022814-auto_grown_20260220174252405": {
+      "all": {
+        "primary": {
+          "points": 10558,
+          "positives": 2495,
+          "prevalence": 0.2363136957757151,
+          "supported": 0.6168781966281492,
+          "supported_positives": 0.8120240480961923,
+          "supported_negatives": 0.5564926206126752,
+          "max_score": {
+            "roc_auc": 0.7945039775694263,
+            "average_precision": 0.6776115269638161
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.7945834369967767,
+            "average_precision": 0.678579463981154
+          },
+          "supported_only_max": {
+            "roc_auc": 0.8689835239721816,
+            "average_precision": 0.779767836355336
+          },
+          "top_decile": {
+            "n": 1055,
+            "fraction_broad": 0.0009478672985781991,
+            "mean_samples": 2.7298578199052135,
+            "cutoff": 153
+          },
+          "matched_ink": {
+            "n": 1891,
+            "fraction_broad": 0.0,
+            "mean_abs_peak_offset": 1.2300370174510842,
+            "central_mass": 0.8663128376133161
+          },
+          "radius2_max": {
+            "roc_auc": 0.7672462623373995,
+            "average_precision": 0.6633603406539148
+          }
+        },
+        "secondary": {
+          "points": 10558,
+          "positives": 2495,
+          "prevalence": 0.2363136957757151,
+          "supported": 0.8614320894108732,
+          "supported_positives": 0.8953907815631262,
+          "supported_negatives": 0.850923973707057,
+          "max_score": {
+            "roc_auc": 0.7487129287720921,
+            "average_precision": 0.5851540529176565
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.7509294168145295,
+            "average_precision": 0.5876893609162743
+          },
+          "supported_only_max": {
+            "roc_auc": 0.7972525348925726,
+            "average_precision": 0.6259093497905512
+          },
+          "top_decile": {
+            "n": 1055,
+            "fraction_broad": 0.3687203791469194,
+            "mean_samples": 3.808530805687204,
+            "cutoff": 162
+          },
+          "matched_ink": {
+            "n": 1891,
+            "fraction_broad": 0.32786885245901637,
+            "mean_abs_peak_offset": 2.2026617310065224,
+            "central_mass": 0.5978685583089912
+          },
+          "radius2_max": {
+            "roc_auc": 0.6828417842754838,
+            "average_precision": 0.5418195269450072
+          }
+        },
+        "simple": {
+          "points": 10558,
+          "positives": 2495,
+          "prevalence": 0.2363136957757151,
+          "supported": 0.8988444781208562,
+          "supported_positives": 0.949498997995992,
+          "supported_negatives": 0.8831700359667618,
+          "max_score": {
+            "roc_auc": 0.7972829697594371,
+            "average_precision": 0.6352466331414628
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.799774819389492,
+            "average_precision": 0.6343786146482289
+          },
+          "supported_only_max": {
+            "roc_auc": 0.8149633107363408,
+            "average_precision": 0.6564646787759434
+          },
+          "top_decile": {
+            "n": 1055,
+            "fraction_broad": 0.581042654028436,
+            "mean_samples": 4.430331753554502,
+            "cutoff": 170
+          },
+          "matched_ink": {
+            "n": 1891,
+            "fraction_broad": 0.5959809624537282,
+            "mean_abs_peak_offset": 1.9779129208531643,
+            "central_mass": 0.693249783515615
+          },
+          "radius2_max": {
+            "roc_auc": 0.7629643759800389,
+            "average_precision": 0.614693813425121
+          }
+        },
+        "fused": {
+          "points": 10558,
+          "positives": 2495,
+          "prevalence": 0.2363136957757151,
+          "supported": 0.8988444781208562,
+          "supported_positives": 0.949498997995992,
+          "supported_negatives": 0.8831700359667618,
+          "max_score": {
+            "roc_auc": 0.8095737052674119,
+            "average_precision": 0.6606469147930933
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.8110380751581296,
+            "average_precision": 0.6437098561120902
+          },
+          "supported_only_max": {
+            "roc_auc": 0.8296201065001412,
+            "average_precision": 0.6832159251756131
+          },
+          "top_decile": {
+            "n": 1055,
+            "fraction_broad": 0.04739336492890995,
+            "mean_samples": 2.713744075829384,
+            "cutoff": 161
+          },
+          "matched_ink": {
+            "n": 1891,
+            "fraction_broad": 0.05446853516657853,
+            "mean_abs_peak_offset": 1.4099242023620662,
+            "central_mass": 0.7383665027030872
+          },
+          "radius2_max": {
+            "roc_auc": 0.7697668187671389,
+            "average_precision": 0.646287298093612
+          }
+        },
+        "segmented_reference": {
+          "v3": {
+            "roc_auc": 0.8060038221053293,
+            "average_precision": 0.6794915411052775
+          },
+          "v4": {
+            "roc_auc": 0.7365631175534748,
+            "average_precision": 0.607134847908483
+          }
+        }
+      },
+      "outside_surface_boxes": {
+        "primary": {
+          "points": 5641,
+          "positives": 919,
+          "prevalence": 0.16291437688353128,
+          "supported": 0.5520297819535543,
+          "supported_positives": 0.6387377584330794,
+          "supported_negatives": 0.5351545955103769,
+          "max_score": {
+            "roc_auc": 0.6517292934376583,
+            "average_precision": 0.41711779285309036
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.6520120437338893,
+            "average_precision": 0.41859134069455406
+          },
+          "supported_only_max": {
+            "roc_auc": 0.7923664626463496,
+            "average_precision": 0.5608921269278666
+          },
+          "top_decile": {
+            "n": 564,
+            "fraction_broad": 0.0035460992907801418,
+            "mean_samples": 2.8173758865248226,
+            "cutoff": 104
+          },
+          "matched_ink": {
+            "n": 571,
+            "fraction_broad": 0.0,
+            "mean_abs_peak_offset": 1.1926444833625218,
+            "central_mass": 0.8657260070018301
+          },
+          "radius2_max": {
+            "roc_auc": 0.6417497288869408,
+            "average_precision": 0.4091833769366757
+          }
+        },
+        "secondary": {
+          "points": 5641,
+          "positives": 919,
+          "prevalence": 0.16291437688353128,
+          "supported": 0.8519765998936358,
+          "supported_positives": 0.8759521218715995,
+          "supported_negatives": 0.8473104616687844,
+          "max_score": {
+            "roc_auc": 0.6487969401209995,
+            "average_precision": 0.37770690784714156
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.6523571281418812,
+            "average_precision": 0.3834521430748674
+          },
+          "supported_only_max": {
+            "roc_auc": 0.6811849832572914,
+            "average_precision": 0.40812473210782674
+          },
+          "top_decile": {
+            "n": 564,
+            "fraction_broad": 0.31560283687943264,
+            "mean_samples": 3.4095744680851063,
+            "cutoff": 122
+          },
+          "matched_ink": {
+            "n": 571,
+            "fraction_broad": 0.3660245183887916,
+            "mean_abs_peak_offset": 2.300788091068301,
+            "central_mass": 0.5627572975413394
+          },
+          "radius2_max": {
+            "roc_auc": 0.6046489494916255,
+            "average_precision": 0.3447826651823195
+          }
+        },
+        "simple": {
+          "points": 5641,
+          "positives": 919,
+          "prevalence": 0.16291437688353128,
+          "supported": 0.8829994681794008,
+          "supported_positives": 0.8933623503808488,
+          "supported_negatives": 0.8809826344769166,
+          "max_score": {
+            "roc_auc": 0.6625501956668921,
+            "average_precision": 0.4177081820202905
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.6675444139187809,
+            "average_precision": 0.4265546568165075
+          },
+          "supported_only_max": {
+            "roc_auc": 0.6986696863580998,
+            "average_precision": 0.4481220588819256
+          },
+          "top_decile": {
+            "n": 564,
+            "fraction_broad": 0.35815602836879434,
+            "mean_samples": 3.5407801418439715,
+            "cutoff": 127
+          },
+          "matched_ink": {
+            "n": 571,
+            "fraction_broad": 0.5078809106830122,
+            "mean_abs_peak_offset": 1.7343841214244016,
+            "central_mass": 0.6661663653293132
+          },
+          "radius2_max": {
+            "roc_auc": 0.6406833662171697,
+            "average_precision": 0.3901128645201209
+          }
+        },
+        "fused": {
+          "points": 5641,
+          "positives": 919,
+          "prevalence": 0.16291437688353128,
+          "supported": 0.8829994681794008,
+          "supported_positives": 0.8933623503808488,
+          "supported_negatives": 0.8809826344769166,
+          "max_score": {
+            "roc_auc": 0.6766140847900619,
+            "average_precision": 0.43463851704524564
+          },
+          "mean_nonzero": {
+            "roc_auc": 0.6823438686047621,
+            "average_precision": 0.4226552642975749
+          },
+          "supported_only_max": {
+            "roc_auc": 0.7165391056872482,
+            "average_precision": 0.4670733108769729
+          },
+          "top_decile": {
+            "n": 564,
+            "fraction_broad": 0.051418439716312055,
+            "mean_samples": 2.625886524822695,
+            "cutoff": 117
+          },
+          "matched_ink": {
+            "n": 571,
+            "fraction_broad": 0.07180385288966724,
+            "mean_abs_peak_offset": 1.5087565674255692,
+            "central_mass": 0.7183062217072722
+          },
+          "radius2_max": {
+            "roc_auc": 0.6527179977131101,
+            "average_precision": 0.4256035818368912
+          }
+        },
+        "segmented_reference": {
+          "v3": {
+            "roc_auc": 0.7185296846331782,
+            "average_precision": 0.5361849726564345
+          },
+          "v4": {
+            "roc_auc": 0.7006173266247542,
+            "average_precision": 0.5090204553559057
+          }
+        }
+      }
+    }
+  }
+}

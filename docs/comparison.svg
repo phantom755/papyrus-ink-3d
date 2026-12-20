@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 712" width="1080" height="712" role="img" aria-labelledby="title desc">
+<title id="title">Performance on published annotations</title>
+<desc id="desc">Equal weight per segment or winding. The four numbers in each row are ROC AUC, average precision, support and fraction with a broad peak. Lower is preferable in the last column only.</desc>
+<rect width="100%" height="100%" fill="#f8faf7"/>
+<g font-family="Arial, Helvetica, sans-serif" font-variant-numeric="tabular-nums">
+<text x="33" y="47" fill="#16323b" text-anchor="start" font-size="30" font-weight="700">Raw CT predictions against published masks</text>
+<text x="34" y="79" fill="#46636b" text-anchor="start" font-size="18">Development samples   /   Equal weight per region   /   All measures run from 0 to 1</text>
+<text x="34" y="127" fill="#46636b" text-anchor="start" font-size="17" font-weight="700">Pathway</text>
+<text x="207" y="127" fill="#46636b" text-anchor="start" font-size="17" font-weight="700">ROC AUC</text>
+<text x="425" y="127" fill="#46636b" text-anchor="start" font-size="17" font-weight="700">Avg. precision</text>
+<text x="643" y="127" fill="#46636b" text-anchor="start" font-size="17" font-weight="700">Support</text>
+<text x="861" y="127" fill="#46636b" text-anchor="start" font-size="17" font-weight="700">Broad peaks ↓</text>
+<line x1="33" y1="146" x2="1043" y2="146" stroke="#c6d9d7" stroke-width="1"/>
+<text x="34" y="178" fill="#16323b" text-anchor="start" font-size="20" font-weight="700">PHerc. 0841</text>
+<text x="207" y="178" fill="#46636b" text-anchor="start" font-size="17">60,213 points   ·   16,041 marked   ·   ±4 voxels</text>
+<text x="34" y="221" fill="#16323b" text-anchor="start" font-size="18">M7</text>
+<line x1="207" y1="215" x2="327" y2="215" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="207" y1="215" x2="284.72" y2="215" stroke="#617f87" stroke-width="3"/>
+<circle cx="284.72" cy="215" r="5.5" fill="#16323b"/>
+<text x="395" y="221" fill="#16323b" text-anchor="end" font-size="18">0.648</text>
+<line x1="425" y1="215" x2="545" y2="215" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="425" y1="215" x2="493.98" y2="215" stroke="#617f87" stroke-width="3"/>
+<circle cx="493.98" cy="215" r="5.5" fill="#16323b"/>
+<text x="613" y="221" fill="#16323b" text-anchor="end" font-size="18">0.575</text>
+<line x1="643" y1="215" x2="763" y2="215" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="643" y1="215" x2="714.91" y2="215" stroke="#617f87" stroke-width="3"/>
+<circle cx="714.91" cy="215" r="5.5" fill="#16323b"/>
+<text x="831" y="221" fill="#16323b" text-anchor="end" font-size="18">0.599</text>
+<line x1="861" y1="215" x2="981" y2="215" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="861" y1="215" x2="861.94" y2="215" stroke="#617f87" stroke-width="3"/>
+<circle cx="861.94" cy="215" r="5.5" fill="#16323b"/>
+<text x="1049" y="221" fill="#16323b" text-anchor="end" font-size="18">0.008</text>
+<text x="34" y="264" fill="#16323b" text-anchor="start" font-size="18">ATLAS</text>
+<line x1="207" y1="258" x2="327" y2="258" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="207" y1="258" x2="299.58" y2="258" stroke="#617f87" stroke-width="3"/>
+<circle cx="299.58" cy="258" r="5.5" fill="#16323b"/>
+<text x="395" y="264" fill="#16323b" text-anchor="end" font-size="18">0.772</text>
+<line x1="425" y1="258" x2="545" y2="258" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="425" y1="258" x2="504.59" y2="258" stroke="#617f87" stroke-width="3"/>
+<circle cx="504.59" cy="258" r="5.5" fill="#16323b"/>
+<text x="613" y="264" fill="#16323b" text-anchor="end" font-size="18">0.663</text>
+<line x1="643" y1="258" x2="763" y2="258" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="643" y1="258" x2="748.2" y2="258" stroke="#617f87" stroke-width="3"/>
+<circle cx="748.2" cy="258" r="5.5" fill="#16323b"/>
+<text x="831" y="264" fill="#16323b" text-anchor="end" font-size="18">0.877</text>
+<line x1="861" y1="258" x2="981" y2="258" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="861" y1="258" x2="902.87" y2="258" stroke="#617f87" stroke-width="3"/>
+<circle cx="902.87" cy="258" r="5.5" fill="#16323b"/>
+<text x="1049" y="264" fill="#16323b" text-anchor="end" font-size="18">0.349</text>
+<text x="34" y="307" fill="#16323b" text-anchor="start" font-size="18">Simple mean</text>
+<line x1="207" y1="301" x2="327" y2="301" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="207" y1="301" x2="303.03" y2="301" stroke="#617f87" stroke-width="3"/>
+<circle cx="303.03" cy="301" r="5.5" fill="#16323b"/>
+<text x="395" y="307" fill="#16323b" text-anchor="end" font-size="18">0.800</text>
+<line x1="425" y1="301" x2="545" y2="301" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="425" y1="301" x2="508.13" y2="301" stroke="#617f87" stroke-width="3"/>
+<circle cx="508.13" cy="301" r="5.5" fill="#16323b"/>
+<text x="613" y="307" fill="#16323b" text-anchor="end" font-size="18">0.693</text>
+<line x1="643" y1="301" x2="763" y2="301" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="643" y1="301" x2="752.01" y2="301" stroke="#617f87" stroke-width="3"/>
+<circle cx="752.01" cy="301" r="5.5" fill="#16323b"/>
+<text x="831" y="307" fill="#16323b" text-anchor="end" font-size="18">0.908</text>
+<line x1="861" y1="301" x2="981" y2="301" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="861" y1="301" x2="918.86" y2="301" stroke="#617f87" stroke-width="3"/>
+<circle cx="918.86" cy="301" r="5.5" fill="#16323b"/>
+<text x="1049" y="307" fill="#16323b" text-anchor="end" font-size="18">0.482</text>
+<rect x="24" y="326" width="1028" height="38" fill="#dceee3" rx="6"/>
+<text x="34" y="350" fill="#006653" text-anchor="start" font-size="18" font-weight="700">Fusion</text>
+<line x1="207" y1="344" x2="327" y2="344" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="207" y1="344" x2="302.86" y2="344" stroke="#006653" stroke-width="3"/>
+<circle cx="302.86" cy="344" r="5.5" fill="#006653"/>
+<text x="395" y="350" fill="#006653" text-anchor="end" font-size="18" font-weight="700">0.799</text>
+<line x1="425" y1="344" x2="545" y2="344" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="425" y1="344" x2="508.92" y2="344" stroke="#006653" stroke-width="3"/>
+<circle cx="508.92" cy="344" r="5.5" fill="#006653"/>
+<text x="613" y="350" fill="#006653" text-anchor="end" font-size="18" font-weight="700">0.699</text>
+<line x1="643" y1="344" x2="763" y2="344" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="643" y1="344" x2="752.01" y2="344" stroke="#006653" stroke-width="3"/>
+<circle cx="752.01" cy="344" r="5.5" fill="#006653"/>
+<text x="831" y="350" fill="#006653" text-anchor="end" font-size="18" font-weight="700">0.908</text>
+<line x1="861" y1="344" x2="981" y2="344" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="861" y1="344" x2="866.87" y2="344" stroke="#006653" stroke-width="3"/>
+<circle cx="866.87" cy="344" r="5.5" fill="#006653"/>
+<text x="1049" y="350" fill="#006653" text-anchor="end" font-size="18" font-weight="700">0.049</text>
+<line x1="33" y1="385" x2="1043" y2="385" stroke="#c6d9d7" stroke-width="1"/>
+<text x="34" y="417" fill="#16323b" text-anchor="start" font-size="20" font-weight="700">PHerc. 1447</text>
+<text x="207" y="417" fill="#46636b" text-anchor="start" font-size="17">1,772,261 points   ·   444,319 marked   ·   ±5 voxels</text>
+<text x="34" y="460" fill="#16323b" text-anchor="start" font-size="18">M7</text>
+<line x1="207" y1="454" x2="327" y2="454" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="207" y1="454" x2="296.88" y2="454" stroke="#617f87" stroke-width="3"/>
+<circle cx="296.88" cy="454" r="5.5" fill="#16323b"/>
+<text x="395" y="460" fill="#16323b" text-anchor="end" font-size="18">0.749</text>
+<line x1="425" y1="454" x2="545" y2="454" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="425" y1="454" x2="498.61" y2="454" stroke="#617f87" stroke-width="3"/>
+<circle cx="498.61" cy="454" r="5.5" fill="#16323b"/>
+<text x="613" y="460" fill="#16323b" text-anchor="end" font-size="18">0.613</text>
+<line x1="643" y1="454" x2="763" y2="454" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="643" y1="454" x2="750.49" y2="454" stroke="#617f87" stroke-width="3"/>
+<circle cx="750.49" cy="454" r="5.5" fill="#16323b"/>
+<text x="831" y="460" fill="#16323b" text-anchor="end" font-size="18">0.896</text>
+<line x1="861" y1="454" x2="981" y2="454" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="861" y1="454" x2="861.53" y2="454" stroke="#617f87" stroke-width="3"/>
+<circle cx="861.53" cy="454" r="5.5" fill="#16323b"/>
+<text x="1049" y="460" fill="#16323b" text-anchor="end" font-size="18">0.004</text>
+<text x="34" y="503" fill="#16323b" text-anchor="start" font-size="18">ATLAS</text>
+<line x1="207" y1="497" x2="327" y2="497" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="207" y1="497" x2="301.17" y2="497" stroke="#617f87" stroke-width="3"/>
+<circle cx="301.17" cy="497" r="5.5" fill="#16323b"/>
+<text x="395" y="503" fill="#16323b" text-anchor="end" font-size="18">0.785</text>
+<line x1="425" y1="497" x2="545" y2="497" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="425" y1="497" x2="500.59" y2="497" stroke="#617f87" stroke-width="3"/>
+<circle cx="500.59" cy="497" r="5.5" fill="#16323b"/>
+<text x="613" y="503" fill="#16323b" text-anchor="end" font-size="18">0.630</text>
+<line x1="643" y1="497" x2="763" y2="497" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="643" y1="497" x2="760.0" y2="497" stroke="#617f87" stroke-width="3"/>
+<circle cx="760.0" cy="497" r="5.5" fill="#16323b"/>
+<text x="831" y="503" fill="#16323b" text-anchor="end" font-size="18">0.975</text>
+<line x1="861" y1="497" x2="981" y2="497" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="861" y1="497" x2="939.26" y2="497" stroke="#617f87" stroke-width="3"/>
+<circle cx="939.26" cy="497" r="5.5" fill="#16323b"/>
+<text x="1049" y="503" fill="#16323b" text-anchor="end" font-size="18">0.652</text>
+<text x="34" y="546" fill="#16323b" text-anchor="start" font-size="18">Simple mean</text>
+<line x1="207" y1="540" x2="327" y2="540" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="207" y1="540" x2="302.8" y2="540" stroke="#617f87" stroke-width="3"/>
+<circle cx="302.8" cy="540" r="5.5" fill="#16323b"/>
+<text x="395" y="546" fill="#16323b" text-anchor="end" font-size="18">0.798</text>
+<line x1="425" y1="540" x2="545" y2="540" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="425" y1="540" x2="502.18" y2="540" stroke="#617f87" stroke-width="3"/>
+<circle cx="502.18" cy="540" r="5.5" fill="#16323b"/>
+<text x="613" y="546" fill="#16323b" text-anchor="end" font-size="18">0.643</text>
+<line x1="643" y1="540" x2="763" y2="540" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="643" y1="540" x2="760.96" y2="540" stroke="#617f87" stroke-width="3"/>
+<circle cx="760.96" cy="540" r="5.5" fill="#16323b"/>
+<text x="831" y="546" fill="#16323b" text-anchor="end" font-size="18">0.983</text>
+<line x1="861" y1="540" x2="981" y2="540" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="861" y1="540" x2="944.73" y2="540" stroke="#617f87" stroke-width="3"/>
+<circle cx="944.73" cy="540" r="5.5" fill="#16323b"/>
+<text x="1049" y="546" fill="#16323b" text-anchor="end" font-size="18">0.698</text>
+<rect x="24" y="565" width="1028" height="38" fill="#dceee3" rx="6"/>
+<text x="34" y="589" fill="#006653" text-anchor="start" font-size="18" font-weight="700">Fusion</text>
+<line x1="207" y1="583" x2="327" y2="583" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="207" y1="583" x2="302.58" y2="583" stroke="#006653" stroke-width="3"/>
+<circle cx="302.58" cy="583" r="5.5" fill="#006653"/>
+<text x="395" y="589" fill="#006653" text-anchor="end" font-size="18" font-weight="700">0.796</text>
+<line x1="425" y1="583" x2="545" y2="583" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="425" y1="583" x2="502.38" y2="583" stroke="#006653" stroke-width="3"/>
+<circle cx="502.38" cy="583" r="5.5" fill="#006653"/>
+<text x="613" y="589" fill="#006653" text-anchor="end" font-size="18" font-weight="700">0.645</text>
+<line x1="643" y1="583" x2="763" y2="583" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="643" y1="583" x2="760.96" y2="583" stroke="#006653" stroke-width="3"/>
+<circle cx="760.96" cy="583" r="5.5" fill="#006653"/>
+<text x="831" y="589" fill="#006653" text-anchor="end" font-size="18" font-weight="700">0.983</text>
+<line x1="861" y1="583" x2="981" y2="583" stroke="#c6d9d7" stroke-width="3"/>
+<line x1="861" y1="583" x2="867.25" y2="583" stroke="#006653" stroke-width="3"/>
+<circle cx="867.25" cy="583" r="5.5" fill="#006653"/>
+<text x="1049" y="589" fill="#006653" text-anchor="end" font-size="18" font-weight="700">0.052</text>
+<line x1="33" y1="629" x2="1043" y2="629" stroke="#c6d9d7" stroke-width="1"/>
+<text x="34" y="661" fill="#46636b" text-anchor="start" font-size="17">Broad peaks measure depth spread in the highest scoring tenth of locations.</text>
+<text x="34" y="688" fill="#46636b" text-anchor="start" font-size="17">They do not measure wrong-sheet assignments or character legibility.</text>
+</g>
+</svg>

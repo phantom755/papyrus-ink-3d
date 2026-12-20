@@ -1,0 +1,52 @@
+[
+  {
+    "file": "w058/labels/inklabels.png",
+    "size": 351810,
+    "sha256": "ba15dd60fc24d249d2ba6f036f902d340df8c035221d648214e6bb426004b18b"
+  },
+  {
+    "file": "w058/labels/mask.png",
+    "size": 199898,
+    "sha256": "7f8d7e72acc4b3019a1a787e4dba00da6cf72dea3b01be255068780faf622ddd"
+  },
+  {
+    "file": "w058/tifxyz/x.tif",
+    "size": 9231686,
+    "sha256": "a1e898eb244421841fd9488d99eb184648935d4f2cf8cd77d55213141ef8afda"
+  },
+  {
+    "file": "w058/tifxyz/y.tif",
+    "size": 9231686,
+    "sha256": "78ab2493045ff28009251a20c973024e07b8e46cc82992e1bf89f2dd4f25b225"
+  },
+  {
+    "file": "w058/tifxyz/z.tif",
+    "size": 9231686,
+    "sha256": "ee0d5f4b834e7b67ad1cb471113a47dd8ce85c1ea2a251d3ec23ce5185033766"
+  },
+  {
+    "file": "w060/labels/inklabels.png",
+    "size": 358173,
+    "sha256": "a8a4992895de72cb32d6dc33e42969ac77e34cc90354d7800eaaae25cb0778cb"
+  },
+  {
+    "file": "w060/labels/mask.png",
+    "size": 245184,
+    "sha256": "56752a81c88560cdac1321f004ddf95bd6c89f2713aab9eeb0f5dedd07d690bf"
+  },
+  {
+    "file": "w060/tifxyz/x.tif",
+    "size": 9625526,
+    "sha256": "eb60515c235a9e4896cf9e18a1493ecc7b1f731f6c38335449383fa4103eb5b8"
+  },
+  {
+    "file": "w060/tifxyz/y.tif",
+    "size": 9625526,
+    "sha256": "6040ae248e76cc51b48ad2d8168091235fcd5c68ce692670c0d833663b089f38"
+  },
+  {
+    "file": "w060/tifxyz/z.tif",
+    "size": 9625526,
+    "sha256": "e726cb5cd606b96a44a731fcf334732e42aad19e0b5eb365ce9573cf1042e4c9"
+  }
+]

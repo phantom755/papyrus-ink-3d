@@ -1,0 +1,14 @@
+scroll	voxel_um	size_z	size_y	size_x	reserved_z_start	volume
+PHerc0125	9.362	20840	8387	8387	13893	s3://vesuvius-challenge-open-data/PHerc0125/volumes/20250821151825-9.362um-1.2m-113keV-masked.zarr/0
+PHerc0191	9.362	18977	8387	8387	12651	s3://vesuvius-challenge-open-data/PHerc0191/volumes/20250821151635-9.362um-1.2m-113keV-masked.zarr/0
+PHerc0211	9.362	19416	7948	7948	12944	s3://vesuvius-challenge-open-data/PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0
+PHerc0257	9.362	18872	8388	8388	12581	s3://vesuvius-challenge-open-data/PHerc0257/volumes/20250821151750-9.362um-1.2m-113keV-masked.zarr/0
+PHerc0268	8.640	14833	12145	12145	9888	s3://vesuvius-challenge-open-data/PHerc0268/volumes/20251110183117-8.640um-1.2m-116keV-masked.zarr/0
+PHerc0358	9.362	14744	7783	7783	9829	s3://vesuvius-challenge-open-data/PHerc0358/volumes/20250821151737-9.362um-1.2m-113keV-masked.zarr/0
+PHerc0800	8.640	24298	9867	9867	16198	s3://vesuvius-challenge-open-data/PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr/0
+PHerc0813	9.362	16993	7947	7947	11328	s3://vesuvius-challenge-open-data/PHerc0813/volumes/20250821151723-9.362um-1.2m-113keV-masked.zarr/0
+PHerc0826	9.362	16920	8169	8169	11280	s3://vesuvius-challenge-open-data/PHerc0826/volumes/20250821151701-9.362um-1.2m-113keV-masked.zarr/0
+PHerc1203	9.362	18977	6844	6844	12651	s3://vesuvius-challenge-open-data/PHerc1203/volumes/20250820131727-9.362um-1.2m-113keV-masked.zarr/0
+PHerc1218	8.640	23247	7593	7593	15498	s3://vesuvius-challenge-open-data/PHerc1218/volumes/20250521120456-8.640um-1.2m-116keV-masked.zarr/0
+PHerc1447	8.640	24297	8343	8343	16198	s3://vesuvius-challenge-open-data/PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr/0
+PHerc1545	9.362	20961	7506	7506	13974	s3://vesuvius-challenge-open-data/PHerc1545/volumes/20250821151648-9.362um-1.2m-113keV-masked.zarr/0

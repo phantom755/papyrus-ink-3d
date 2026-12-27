@@ -1,0 +1,6 @@
+# Install the PyTorch build for your GPU and dynamic-network-architectures separately.
+numpy==2.2.6
+requests>=2.32.5,<3
+filelock>=3.18,<5
+zarr==2.18.7
+numcodecs==0.15.2

@@ -1,0 +1,6 @@
+# Preserve exact bytes of the provenance records and calibrated model source.
+*.json -text
+*.py -text
+*.csv -text
+*.tsv -text
+*.npz binary

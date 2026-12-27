@@ -1,0 +1,6 @@
+# Additional dependencies only for replaying public annotation checks.
+scipy==1.18.1
+pillow>=11.2
+tifffile>=2025.1.10
+# LZW-compressed public reference TIFFs
+imagecodecs==2026.11.11

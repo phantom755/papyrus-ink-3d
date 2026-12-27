@@ -1,0 +1,75 @@
+{
+  "0846B": {
+    "shape": [
+      13926,
+      7859,
+      7859
+    ],
+    "tiles": 873,
+    "pitch": 9.362,
+    "axis": "0ed8ea497459bf9855804d5abf316df6db63d37f7f407002363e0f33e6156604",
+    "sites": "ed3b00cf58d4a2db471706fbe37362890539374eab0ca5ad83661027c678b55f",
+    "target": "c456daef7d86af5b99691cc18febec80ff1aee9b99a17ddb1ae6f0605ce098c6",
+    "groups": "6c8cbf73674975f4c447db7b153813b0d26547d938d59a107c7383f56969a08e",
+    "reference": {
+      "url": "https://huggingface.co/datasets/vincentl065/herculaneum-ink-labels/resolve/f27362f14f7c93902555164d56b6c1e2131c994a/PHerc0846B/z11lasagna/z11_hand_strokes_v1/labels_3d/points.npz",
+      "size": 82530455,
+      "sha": "3c3f08773bdf7267109a6f78b96a605ec791ca7604390d8594fd24ffcabcb51d"
+    }
+  },
+  "1451": {
+    "shape": [
+      17998,
+      5815,
+      5815
+    ],
+    "tiles": 885,
+    "pitch": 8.64,
+    "axis": "2c7a61b029b2942fa5a50bee3381b97c34c6b6aabf9d57f4e244247bf7195063",
+    "sites": "c95488683b27d97967320089a13ab2c909bc98430f1382a6ba11e12df8a1cade",
+    "target": "ebb13217885640777b194cccd912112b1b9b31b5f95dfe3cd18b4fb6d559c91d",
+    "groups": "2f50af53d82abe22aa66ff678df87af52d43e6c8708267471b7c918217b81c81",
+    "reference": {
+      "url": "https://huggingface.co/datasets/GreenTomato5/herculaneum-strips/resolve/b0321ee0df53306d23c81b42a6119e338f529cf2/PHerc1451/PHerc1451_full_height_tifxyz_labels.zip",
+      "size": 3454457446,
+      "sha": "faa8d40528c8d1a76493b6a774fadd6795faee58b4baea436cf0b405629faa1b"
+    },
+    "files": {
+      "z": {
+        "name": "PHerc1451_full_height/z.tif",
+        "size": 996739936,
+        "sha": "b2a16f045b0adf00f9ab4c2addf516ef6477c80890866171a3a8d35ffa108223"
+      },
+      "y": {
+        "name": "PHerc1451_full_height/y.tif",
+        "size": 1236424715,
+        "sha": "c2ee42365ad5f7ff1dc665319bce1a75005e90f5ddffa5a74b9bdc1d1f6c6722"
+      },
+      "x": {
+        "name": "PHerc1451_full_height/x.tif",
+        "size": 1222434890,
+        "sha": "c0759593703608d32cb9fe84fb65857d832c958a4f3043ba0f0f2ca39211fefd"
+      },
+      "ink": {
+        "name": "PHerc1451_full_height/PHerc1451_full_height_complete_inklabels.tif",
+        "size": 9327245,
+        "sha": "9ef94a34582d678b659cc6a6adb27caa9f5ba53fb544d3cf1cb797f33de0975e"
+      },
+      "ok": {
+        "name": "PHerc1451_full_height/PHerc1451_full_height_complete_supervision.tif",
+        "size": 9330061,
+        "sha": "73c42d22aefc1630b7e38e569b0fb897292282ff0c706173be783e4f606bf6aa"
+      },
+      "boxes": {
+        "name": "PHerc1451_full_height/boxes.json",
+        "size": 2751,
+        "sha": "b9ea32bd28a777883ac2411b0b73a4c4f3e4cd991386a77de35a8b30123d66e5"
+      },
+      "meta": {
+        "name": "PHerc1451_full_height/meta.json",
+        "size": 463,
+        "sha": "6f68debda35c27f648ed632667ddd64537860eacf7401c22759c2330d2cad98d"
+      }
+    }
+  }
+}

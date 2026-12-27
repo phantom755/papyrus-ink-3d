@@ -1,0 +1,3 @@
+# In addition to inference dependencies, including PyTorch.
+scipy==1.18.1
+pyarrow==26.0.1

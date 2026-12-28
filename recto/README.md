@@ -2,7 +2,7 @@
 
 This detector estimates ink **inside a raw CT cube**. It reads local curved layers, projects each response back to the scan and discounts responses away from likely papyrus. It returns scores in the scan’s original coordinates. To evaluate a manuscript, run the same detector over the desired volume and project the completed scores onto a sheet afterwards.
 
-[Plan all 13 ranges offline](REGIONS.md) · [Optional streaming runner and December inputs](stream/README.md) · [Evaluation and limitations](EVALUATION.md) · [Training and third-party data](PROVENANCE.md) · [Rebuild the learned field](TRAINING.md) · [Original entry](../README-v1.md)
+[Plan all 13 ranges offline](REGIONS.md) · [Optional streaming runner and December inputs](stream/README.md) · [Run on a Radeon](radeon/README.md) · [Evaluation and limitations](EVALUATION.md) · [Training and third-party data](PROVENANCE.md) · [Rebuild the learned field](TRAINING.md) · [Original entry](../README-v1.md)
 
 ## Quick start
 

@@ -2,7 +2,7 @@
 
 This detector estimates ink **inside a raw CT cube**. It reads local curved layers, projects each response back to the scan and discounts responses away from likely papyrus. It returns scores in the scan’s original coordinates. To evaluate a manuscript, run the same detector over the desired volume and project the completed scores onto a sheet afterwards.
 
-[Evaluation and limitations](EVALUATION.md) · [Training and third-party data](PROVENANCE.md) · [Rebuild the learned field](TRAINING.md) · [Original entry](../README-v1.md)
+[Plan all 13 ranges offline](REGIONS.md) · [Evaluation and limitations](EVALUATION.md) · [Training and third-party data](PROVENANCE.md) · [Rebuild the learned field](TRAINING.md) · [Original entry](../README-v1.md)
 
 ## Quick start
 
@@ -51,6 +51,8 @@ For a realistic estimate on your hardware, use `--plan` with the intended bounds
 
 ### Evaluate an original scan
 
+Use `python regions.py --scroll 0211 --parts 3` to plan three separate stores offline. The [range guide](REGIONS.md) gives exact input margins, scheduling costs and sparse mirror checks for all thirteen volumes.
+
 Use a local level-zero Zarr v2 array or its parent group. The array must have axes Z,Y,X, native pitch, original coordinates and unsigned 8-bit intensity. The [table of original scans](upstream/scrolls.tsv) specifies the shape, pitch and URI for each of the thirteen manuscripts. To stream the listed original instead of using a local store, set `--volume public`. Streaming a large region can use substantial bandwidth. Estimate the work before starting it.
 
 ```bash
@@ -66,7 +68,7 @@ python runner/infer.py --scroll 0211 --volume /data/scan.zarr \
   --output /results/211-all.zarr
 ```
 
-All ranges are half-open. An output store has full global shape and metadata in its group attributes. `papyrus.zyx` records the requested range. Only points inside that range are evaluated. Outside it the implicit fill of zero carries no information. Dataset `0` stores uint8 scores from 0 to 255, where larger values indicate a higher ink response. The scores are uncalibrated. For evaluation, try the maximum at the recto and two native voxels on each side along the normal, a five-sample slab.
+All ranges are half-open. An output store has full global shape and metadata in its group attributes. `papyrus.zyx` records the requested range. Only points inside that range are evaluated. Outside it the implicit fill of zero carries no information. Dataset `0` stores uint8 scores from 0 to 255, where larger values indicate a higher ink response. The scores are uncalibrated. Our preferred rendering is the maximum over five native samples along the recto normal, at the center and two voxels on each side. [Slab comparison and input coverage](REGIONS.md#evaluation-and-rendering)
 
 Use an output directory on a local disk with room for the predicted chunks. Run one writer per output. To split a job, give each process its own directory and disjoint output bounds. Use `--stop-file FILE` and create that file to request a clean interruption. Remove it or change the stop-file path before resuming. Use the same source, program, weights, backend and bounds with `--resume`. The program uses a SQLite ledger and rereads data to detect incomplete chunks. Keep the input store unchanged.
 
